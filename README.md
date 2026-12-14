@@ -1,18 +1,33 @@
-## Hi there 👋
+Hi, I’m Mohamed Hamza Ghoul (MedOx) 👋
 
-- 🏠 I am currently working and living in Bologna, Italy. I work at Codebaker where I contribute to the development of innovative web solutions.
-- I'm currently working as a Mobile & Web Developer with a focus on creating seamless user experiences across platforms.
-- I specialize in React, Next.js, and Flutter, with a strong background in computer networks and web development.
-- 🚀 Previously I worked on monitoring tools, including an IP/MPLS backbone monitoring tool during my Master's degree.
-- 💡 My focus is on writing clean, efficient code, optimizing performance, and delivering high-quality projects. I constantly seek to learn and stay up to date with the latest technologies.
-- 🌱 I’m currently learning more about NodeJS (mainly using Express), microservice architecture, K8s and how to use some different databases (mainly Postgres, MongoDB and Neo4J). Further down the list...VueJS, Python, GitHub Actions and more SQL stuff.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/hamza-ghoul/)
+Senior Full Stack & Mobile Software Engineer
 
-### Skills
-- **Frontend**: React, Next.js, Flutter, TypeScript, Tailwind CSS
-- **Backend**: Node.js (Express), REST APIs, MongoDB, PostgreSQL
-- **Cloud & Serverless**:
-    - AWS (Lambda, API Gateway, DynamoDB, S3)
-    - Serverless architectures & event-driven systems
-    - Basic AWS IAM & cloud fundamentals
-- **DevOps & Tools**: Git & GitHub, Docker, GitHub Actions, Postman, Figma
+Based in Italy, with 9+ years of professional software development experience and 5+ years building Flutter applications.
+
+I design, build and deploy production-ready web, mobile and cloud solutions.
+
+Technical expertise
+
+* Frontend: React, Next.js, TypeScript
+* Mobile: Flutter, Dart, BLoC
+* Backend: Node.js, Express, Hono, REST APIs, GraphQL
+* Databases: PostgreSQL, MySQL, MongoDB, DynamoDB
+* Cloud: AWS, Lambda, EC2, S3, CloudFront
+* DevOps: Docker, GitHub Actions, CI/CD, nginx
+* Integrations: Stripe, Firebase, WhatsApp Cloud API
+
+Professional experience
+
+* Cross-platform mobile applications
+* Multi-tenant B2B platforms
+* IoT and Bluetooth integrations
+* ERP and CRM integrations
+* Cloud infrastructure and automated deployments
+* App Store and Google Play releases
+
+Connect with me
+
+* Portfolio: https://www.medox-portfolio.com
+* LinkedIn: https://www.linkedin.com/in/hamza-ghoul
+
+Languages: English, French, Italian and Arabic.
